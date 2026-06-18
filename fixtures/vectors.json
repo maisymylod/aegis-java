@@ -1,0 +1,358 @@
+{
+  "key_vectors": [
+    {
+      "label": "root",
+      "seed_hex": "61656769732d6f66666c696e652d726f6f742d6b65792d736565642d30303031",
+      "public_key_hex": "db22cbb40af6354eb70ad1006704cb71ec025e92115ff7b3ab0c2e08e89cd330"
+    },
+    {
+      "label": "gs-canberra:v1",
+      "seed_hex": "61656769732d67726f756e642d73746174696f6e2d63616e62657272612d303101",
+      "public_key_hex": "6e9a063d0992bfceb7a7bce281377de12380d302f0b8f75503fd158893b9d131"
+    },
+    {
+      "label": "gs-svalbard:v1",
+      "seed_hex": "61656769732d67726f756e642d73746174696f6e2d7376616c626172642d303201",
+      "public_key_hex": "644a19521b4f8555cef605594cbfecc65515dcc20da16bc20b98d10091439a22"
+    },
+    {
+      "label": "gs-canberra:v2",
+      "seed_hex": "61656769732d67726f756e642d73746174696f6e2d63616e62657272612d303102",
+      "public_key_hex": "97d5c204f86dd0972013d3476d380273ee2e89c73276420462d2cca5598778ac"
+    },
+    {
+      "label": "short-seed",
+      "seed_hex": "6576696c6576696c6576696c6576696c6576696c6576696c6576696c6576696c",
+      "public_key_hex": "c5dfcf46ac65345bc36525a014df8657eb3ddd7c8faca79507c8cbaa81199fc8"
+    },
+    {
+      "label": "long-seed-hashed",
+      "seed_hex": "74686973207365656420697320646566696e6974656c79206c6f6e676572207468616e207468697274792074776f2062797465732121",
+      "public_key_hex": "c47963904d578bc3b0450fd999b3c4ffadbcf2d667c4f14f4e0447e7779d6488"
+    }
+  ],
+  "sign_vectors": [
+    {
+      "envelope": {
+        "command": "enter_safe_mode",
+        "target": "HEL-1",
+        "ground_station_id": "gs-canberra",
+        "key_id": "gs-canberra:v1",
+        "issued_at": 1000.0,
+        "nonce": "sig-nonce-0",
+        "params": {},
+        "signature_hex": ""
+      },
+      "signed_bytes_utf8": "{\"command\": \"enter_safe_mode\", \"ground_station_id\": \"gs-canberra\", \"issued_at\": 1000.0, \"key_id\": \"gs-canberra:v1\", \"nonce\": \"sig-nonce-0\", \"params\": {}, \"target\": \"HEL-1\"}",
+      "seed_hex": "61656769732d67726f756e642d73746174696f6e2d63616e62657272612d303101",
+      "signature_hex": "2b5456f6a779aeed63f108a5d1730cf2288606c8b66cae160b17a86ac5b56a642f3cfec7eb3311f03689b1e77b8f00da69e37bf05f1d88aef1f333c123edce00",
+      "public_key_hex": "6e9a063d0992bfceb7a7bce281377de12380d302f0b8f75503fd158893b9d131"
+    },
+    {
+      "envelope": {
+        "command": "enter_safe_mode",
+        "target": "HEL-1",
+        "ground_station_id": "gs-canberra",
+        "key_id": "gs-canberra:v1",
+        "issued_at": 1000.0,
+        "nonce": "sig-nonce-1",
+        "params": {
+          "mode": "safe",
+          "level": 2
+        },
+        "signature_hex": ""
+      },
+      "signed_bytes_utf8": "{\"command\": \"enter_safe_mode\", \"ground_station_id\": \"gs-canberra\", \"issued_at\": 1000.0, \"key_id\": \"gs-canberra:v1\", \"nonce\": \"sig-nonce-1\", \"params\": {\"level\": 2, \"mode\": \"safe\"}, \"target\": \"HEL-1\"}",
+      "seed_hex": "61656769732d67726f756e642d73746174696f6e2d63616e62657272612d303101",
+      "signature_hex": "198a57b29940b7f704d775a3f25b7412b233fd75106973896e7a2799f8ddf875dcaf3b45e90a43610193220c7362885e16012e3a529c654ef7caf6d2eed62407",
+      "public_key_hex": "6e9a063d0992bfceb7a7bce281377de12380d302f0b8f75503fd158893b9d131"
+    },
+    {
+      "envelope": {
+        "command": "enter_safe_mode",
+        "target": "HEL-1",
+        "ground_station_id": "gs-canberra",
+        "key_id": "gs-canberra:v1",
+        "issued_at": 1000.0,
+        "nonce": "sig-nonce-2",
+        "params": {
+          "z_last": true,
+          "a_first": 1,
+          "nested": {
+            "b": 2,
+            "a": [
+              3,
+              2,
+              1
+            ]
+          }
+        },
+        "signature_hex": ""
+      },
+      "signed_bytes_utf8": "{\"command\": \"enter_safe_mode\", \"ground_station_id\": \"gs-canberra\", \"issued_at\": 1000.0, \"key_id\": \"gs-canberra:v1\", \"nonce\": \"sig-nonce-2\", \"params\": {\"a_first\": 1, \"nested\": {\"a\": [3, 2, 1], \"b\": 2}, \"z_last\": true}, \"target\": \"HEL-1\"}",
+      "seed_hex": "61656769732d67726f756e642d73746174696f6e2d63616e62657272612d303101",
+      "signature_hex": "68347230b4ad5e866872a867912217fa331bb8aca67005004e966817a6fd7b04b1c9779cc8e2f1dc1388539971d274cb42f6b84d4b371e5d65bccfe3c7111306",
+      "public_key_hex": "6e9a063d0992bfceb7a7bce281377de12380d302f0b8f75503fd158893b9d131"
+    }
+  ],
+  "cert_vectors": [
+    {
+      "cert": {
+        "key_id": "gs-canberra:v1",
+        "ground_station_id": "gs-canberra",
+        "public_key_hex": "6e9a063d0992bfceb7a7bce281377de12380d302f0b8f75503fd158893b9d131",
+        "version": 1,
+        "root_signature_hex": "5a207366f083452703512d4da5b0d0b38a1c19cde9bf13d2f8455a84fd371744bdf9bb3fc8265694782989820a2f74fffef690a80c502d16649d5d9f48224e07"
+      },
+      "signed_bytes_utf8": "{\"ground_station_id\": \"gs-canberra\", \"key_id\": \"gs-canberra:v1\", \"public_key_hex\": \"6e9a063d0992bfceb7a7bce281377de12380d302f0b8f75503fd158893b9d131\", \"version\": 1}",
+      "root_public_key_hex": "db22cbb40af6354eb70ad1006704cb71ec025e92115ff7b3ab0c2e08e89cd330",
+      "root_seed_hex": "61656769732d6f66666c696e652d726f6f742d6b65792d736565642d30303031",
+      "signing_seed_hex": "61656769732d67726f756e642d73746174696f6e2d63616e62657272612d303101"
+    },
+    {
+      "cert": {
+        "key_id": "gs-svalbard:v1",
+        "ground_station_id": "gs-svalbard",
+        "public_key_hex": "644a19521b4f8555cef605594cbfecc65515dcc20da16bc20b98d10091439a22",
+        "version": 1,
+        "root_signature_hex": "ac6468238fb705d7bea1d877a96dd3ded9fa14a8ff68cc003e2296ada164eb04af6a6b3a6631ba74e9f40d1ba34ad28397d1f0fac5e6aeb70352b7031acd1804"
+      },
+      "signed_bytes_utf8": "{\"ground_station_id\": \"gs-svalbard\", \"key_id\": \"gs-svalbard:v1\", \"public_key_hex\": \"644a19521b4f8555cef605594cbfecc65515dcc20da16bc20b98d10091439a22\", \"version\": 1}",
+      "root_public_key_hex": "db22cbb40af6354eb70ad1006704cb71ec025e92115ff7b3ab0c2e08e89cd330",
+      "root_seed_hex": "61656769732d6f66666c696e652d726f6f742d6b65792d736565642d30303031",
+      "signing_seed_hex": "61656769732d67726f756e642d73746174696f6e2d7376616c626172642d303201"
+    },
+    {
+      "cert": {
+        "key_id": "gs-canberra:v2",
+        "ground_station_id": "gs-canberra",
+        "public_key_hex": "97d5c204f86dd0972013d3476d380273ee2e89c73276420462d2cca5598778ac",
+        "version": 2,
+        "root_signature_hex": "98413391ce333bed544855961395381985da020db798d2e8f446d2ec762fcbc7e61153c580ee2b65f8ed9daa12166e40ff6a9f72bf6cf647d717c030fcf7140c"
+      },
+      "signed_bytes_utf8": "{\"ground_station_id\": \"gs-canberra\", \"key_id\": \"gs-canberra:v2\", \"public_key_hex\": \"97d5c204f86dd0972013d3476d380273ee2e89c73276420462d2cca5598778ac\", \"version\": 2}",
+      "root_public_key_hex": "db22cbb40af6354eb70ad1006704cb71ec025e92115ff7b3ab0c2e08e89cd330",
+      "root_seed_hex": "61656769732d6f66666c696e652d726f6f742d6b65792d736565642d30303031",
+      "signing_seed_hex": "61656769732d67726f756e642d73746174696f6e2d63616e62657272612d303102"
+    }
+  ],
+  "verifier_scenarios": [
+    {
+      "name": "valid_command_accepted",
+      "verify_clock": 1000.0,
+      "envelopes": [
+        {
+          "command": "enter_safe_mode",
+          "target": "HEL-1",
+          "ground_station_id": "gs-canberra",
+          "key_id": "gs-canberra:v1",
+          "issued_at": 1000.0,
+          "nonce": "n0",
+          "params": {},
+          "signature_hex": "d90bac389076586a134ebcfbb2e025a08f6f79a54964951d8d04dc92dd063bb7002f266b32da4128a7c5208549d72a0f7e8eb3676bab31d8b9fc975dae14f308"
+        }
+      ],
+      "expected": [
+        "ok"
+      ]
+    },
+    {
+      "name": "forged_signature_rejected",
+      "verify_clock": 1000.0,
+      "envelopes": [
+        {
+          "command": "enter_safe_mode",
+          "target": "HEL-1",
+          "ground_station_id": "gs-canberra",
+          "key_id": "gs-canberra:v1",
+          "issued_at": 1000.0,
+          "nonce": "n0",
+          "params": {},
+          "signature_hex": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        }
+      ],
+      "expected": [
+        "bad_signature"
+      ]
+    },
+    {
+      "name": "unsigned_rejected",
+      "verify_clock": 1000.0,
+      "envelopes": [
+        {
+          "command": "monitor",
+          "target": "HEL-1",
+          "ground_station_id": "gs-canberra",
+          "key_id": "gs-canberra:v1",
+          "issued_at": 1000.0,
+          "nonce": "n0",
+          "params": {},
+          "signature_hex": ""
+        }
+      ],
+      "expected": [
+        "unsigned"
+      ]
+    },
+    {
+      "name": "tampered_command_rejected",
+      "verify_clock": 1000.0,
+      "envelopes": [
+        {
+          "command": "self_destruct",
+          "target": "HEL-1",
+          "ground_station_id": "gs-canberra",
+          "key_id": "gs-canberra:v1",
+          "issued_at": 1000.0,
+          "nonce": "n0",
+          "params": {},
+          "signature_hex": "6eaf7a2ac44d8aeacbc1fc7e58f87cfea8a38527aad8511c6b05b54898b4e66b183138fb91e08564f2dca95fb39b40b239fce6dfed718582e57558b67250770f"
+        }
+      ],
+      "expected": [
+        "bad_signature"
+      ]
+    },
+    {
+      "name": "replay_rejected_on_second_use",
+      "verify_clock": 1000.0,
+      "envelopes": [
+        {
+          "command": "monitor",
+          "target": "HEL-1",
+          "ground_station_id": "gs-canberra",
+          "key_id": "gs-canberra:v1",
+          "issued_at": 1000.0,
+          "nonce": "n0",
+          "params": {},
+          "signature_hex": "6eaf7a2ac44d8aeacbc1fc7e58f87cfea8a38527aad8511c6b05b54898b4e66b183138fb91e08564f2dca95fb39b40b239fce6dfed718582e57558b67250770f"
+        },
+        {
+          "command": "monitor",
+          "target": "HEL-1",
+          "ground_station_id": "gs-canberra",
+          "key_id": "gs-canberra:v1",
+          "issued_at": 1000.0,
+          "nonce": "n0",
+          "params": {},
+          "signature_hex": "6eaf7a2ac44d8aeacbc1fc7e58f87cfea8a38527aad8511c6b05b54898b4e66b183138fb91e08564f2dca95fb39b40b239fce6dfed718582e57558b67250770f"
+        }
+      ],
+      "expected": [
+        "ok",
+        "replay"
+      ]
+    },
+    {
+      "name": "stale_command_rejected",
+      "verify_clock": 11000.0,
+      "envelopes": [
+        {
+          "command": "monitor",
+          "target": "HEL-1",
+          "ground_station_id": "gs-canberra",
+          "key_id": "gs-canberra:v1",
+          "issued_at": 1000.0,
+          "nonce": "n0",
+          "params": {},
+          "signature_hex": "6eaf7a2ac44d8aeacbc1fc7e58f87cfea8a38527aad8511c6b05b54898b4e66b183138fb91e08564f2dca95fb39b40b239fce6dfed718582e57558b67250770f"
+        }
+      ],
+      "expected": [
+        "stale"
+      ]
+    },
+    {
+      "name": "unknown_key_rejected",
+      "verify_clock": 1000.0,
+      "envelopes": [
+        {
+          "command": "monitor",
+          "target": "HEL-1",
+          "ground_station_id": "gs-canberra",
+          "key_id": "gs-nope:v9",
+          "issued_at": 1000.0,
+          "nonce": "n0",
+          "params": {},
+          "signature_hex": "6eaf7a2ac44d8aeacbc1fc7e58f87cfea8a38527aad8511c6b05b54898b4e66b183138fb91e08564f2dca95fb39b40b239fce6dfed718582e57558b67250770f"
+        }
+      ],
+      "expected_in": [
+        [
+          "unknown_key",
+          "bad_signature"
+        ]
+      ]
+    }
+  ],
+  "rotation_scenario": {
+    "verify_clock": 1000.0,
+    "registry": {
+      "root_public_hex": "db22cbb40af6354eb70ad1006704cb71ec025e92115ff7b3ab0c2e08e89cd330",
+      "certs": [
+        {
+          "key_id": "gs-canberra:v1",
+          "ground_station_id": "gs-canberra",
+          "public_key_hex": "6e9a063d0992bfceb7a7bce281377de12380d302f0b8f75503fd158893b9d131",
+          "version": 1,
+          "root_signature_hex": "5a207366f083452703512d4da5b0d0b38a1c19cde9bf13d2f8455a84fd371744bdf9bb3fc8265694782989820a2f74fffef690a80c502d16649d5d9f48224e07"
+        },
+        {
+          "key_id": "gs-svalbard:v1",
+          "ground_station_id": "gs-svalbard",
+          "public_key_hex": "644a19521b4f8555cef605594cbfecc65515dcc20da16bc20b98d10091439a22",
+          "version": 1,
+          "root_signature_hex": "ac6468238fb705d7bea1d877a96dd3ded9fa14a8ff68cc003e2296ada164eb04af6a6b3a6631ba74e9f40d1ba34ad28397d1f0fac5e6aeb70352b7031acd1804"
+        },
+        {
+          "key_id": "gs-canberra:v2",
+          "ground_station_id": "gs-canberra",
+          "public_key_hex": "97d5c204f86dd0972013d3476d380273ee2e89c73276420462d2cca5598778ac",
+          "version": 2,
+          "root_signature_hex": "98413391ce333bed544855961395381985da020db798d2e8f446d2ec762fcbc7e61153c580ee2b65f8ed9daa12166e40ff6a9f72bf6cf647d717c030fcf7140c"
+        }
+      ],
+      "revoked": [
+        "gs-canberra:v1"
+      ]
+    },
+    "old_envelope": {
+      "command": "monitor",
+      "target": "HEL-1",
+      "ground_station_id": "gs-canberra",
+      "key_id": "gs-canberra:v1",
+      "issued_at": 1000.0,
+      "nonce": "n0",
+      "params": {},
+      "signature_hex": "6eaf7a2ac44d8aeacbc1fc7e58f87cfea8a38527aad8511c6b05b54898b4e66b183138fb91e08564f2dca95fb39b40b239fce6dfed718582e57558b67250770f"
+    },
+    "new_envelope": {
+      "command": "monitor",
+      "target": "HEL-1",
+      "ground_station_id": "gs-canberra",
+      "key_id": "gs-canberra:v2",
+      "issued_at": 1000.0,
+      "nonce": "r0",
+      "params": {},
+      "signature_hex": "1c86a84bd54e47c0999f50d5875627e631d07c8df3c259f106af1d56c9039916ce397534550b8855bef71b2ef0c64460cc94c9beca4a3cd4a4e7d99be4849409"
+    },
+    "expected_old": "revoked_key",
+    "expected_new": "ok"
+  },
+  "untrusted_cert_scenario": {
+    "trusted_root_public_hex": "db22cbb40af6354eb70ad1006704cb71ec025e92115ff7b3ab0c2e08e89cd330",
+    "rogue_cert": {
+      "key_id": "gs-evil:v1",
+      "ground_station_id": "gs-evil",
+      "public_key_hex": "c5dfcf46ac65345bc36525a014df8657eb3ddd7c8faca79507c8cbaa81199fc8",
+      "version": 1,
+      "root_signature_hex": "4d67e8d7deabfa236364edbb19615919edbb575963eb55c79e99b3be3b9039188618db6ab1f9c4e1fe7e4a3c346d62511982ab9d7312f2c6b142b15716f95c05"
+    },
+    "rogue_cert_signed_bytes_utf8": "{\"ground_station_id\": \"gs-evil\", \"key_id\": \"gs-evil:v1\", \"public_key_hex\": \"c5dfcf46ac65345bc36525a014df8657eb3ddd7c8faca79507c8cbaa81199fc8\", \"version\": 1}",
+    "expected_chains_to_root": false
+  },
+  "config": {
+    "COMMAND_TTL_S": 120,
+    "skew_s": 5
+  }
+}
