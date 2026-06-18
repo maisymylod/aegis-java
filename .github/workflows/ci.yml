@@ -1,0 +1,58 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-and-parity:
+    name: Build + cross-language parity gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "11"
+
+      - name: Build the Java port (javac)
+        run: make build
+
+      - name: Parity suite (shared vectors) + unit suite
+        # The committed fixtures were generated from the original aegis core; this
+        # gate fails if the Java port stops reproducing them byte-for-byte.
+        run: make test
+
+  fixtures-provenance:
+    name: Fixtures provenance (re-derive from the original core)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: aegis-java
+
+      - name: Check out the original aegis sibling
+        uses: actions/checkout@v4
+        with:
+          repository: maisymylod/aegis
+          path: aegis
+        continue-on-error: true
+        id: clone_aegis
+
+      - name: Set up Python
+        if: steps.clone_aegis.outcome == 'success'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install the original core's crypto dependency
+        if: steps.clone_aegis.outcome == 'success'
+        run: pip install cryptography
+
+      - name: Re-verify the committed fixtures against the original
+        if: steps.clone_aegis.outcome == 'success'
+        working-directory: aegis-java
+        run: python3 tools/recheck_vectors.py --aegis-src ../aegis/src
